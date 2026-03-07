@@ -8,4 +8,6 @@ b = 40
 
 print(a + b)
 
-
+c = 20
+d = 10
+print(c*d)
