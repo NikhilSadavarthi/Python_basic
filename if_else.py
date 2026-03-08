@@ -4,14 +4,15 @@ print(age)
 
 a = 10
 b = 40
-<<<<<<< HEAD
+print(a**b)
+# <<<<<<< HEAD
 
 
-print(a + b)
+# print(a + b)
 
-c = 20
-d = 10
-print(c*d)
-=======
-print(a+b)
->>>>>>> parent of 76f51d2 (new added)
+# c = 20
+# d = 10
+# print(c*d)
+
+# print(a+b)
+# >>>>>>> parent of 76f51d2 (new added)
